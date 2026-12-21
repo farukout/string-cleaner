@@ -3,3 +3,6 @@
 Simple demo project
 
 ## Contributors
+
+Faruk Dikici
+Medipol Students
